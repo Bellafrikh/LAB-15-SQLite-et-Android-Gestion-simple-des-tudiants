@@ -16,7 +16,7 @@ Ce projet est une application Android native développée dans le cadre des trav
 - **SDK de compilation** : API 36 (Android 15+)
 - **Architecture** : Pattern Service-Oriented (Utilisation d'un `EtudiantService` pour la séparation de la logique métier).
 
-## 📁 Structure du Projet
+## Structure du Projet
 text app/src/main/java/projet/emsi/ma/app_15/ ├── classes/ │   └── Etudiant.java        # Modèle de données (Nom, Prénom, ID) ├── service/ │   └── EtudiantService.java  # Logique métier et manipulation de la donnée └── MainActivity.java        # Contrôleur principal et gestion des événements UIapp/src/main/res/layout/ └── activity_main.xml        # Design de l'interface utilisateur (XML)
 
 
@@ -33,7 +33,7 @@ text app/src/main/java/projet/emsi/ma/app_15/ ├── classes/ │   └──
    Cliquez sur "Sync Project with Gradle Files".
    Lancez l'application sur un émulateur ou un appareil physique.
 
-   ## 📖 Utilisation
+###  Utilisation
 
 1. **Ajouter un étudiant** : 
    - Remplissez les champs "Nom" et "Prénom".
